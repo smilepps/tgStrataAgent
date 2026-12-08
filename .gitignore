@@ -9,4 +9,4 @@ env/
 venv/
 .venv/
 *.log
-/Skills
+/Skills/
